@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashish Choudhary – Engineer at Juspay | Engineering × Strategy</title>
+<meta name="description" content="Ashish Choudhary is an engineer at Juspay who builds payments systems from first principles, loves strategy, reads daily, and works with Aarambh to bring migrant children into school.">
+<link rel="canonical" href="https://mind-ashish.github.io/">
+<meta property="og:title" content="Ashish Choudhary – Engineer at Juspay">
+<meta property="og:description" content="Backend engineer building payments systems: low-latency code, high-throughput services and the security model around them.">
+<meta property="og:url" content="https://mind-ashish.github.io/">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ashish Choudhary",
+  "url": "https://mind-ashish.github.io/",
+  "jobTitle": "Software Development Engineer II",
+  "worksFor": { "@type": "Organization", "name": "Juspay", "url": "https://juspay.io" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Guru Gobind Singh Indraprastha University" },
+  "knowsAbout": ["Backend engineering", "Haskell", "Rust", "Payments", "Card issuance", "Payment terminals", "Distributed systems", "Fintech strategy"],
+  "sameAs": [
+    "https://www.linkedin.com/in/ashish-choudhary-039954179/",
+    "https://github.com/mind-ashish"
+  ]
+}
+</script>
+<style>
+  :root {
+    --paper: #faf8f4; --ink: #1c1b19; --muted: #6b675f; --line: #e4dfd6;
+    --accent: #1f5c4a; --card: #ffffff;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #151513; --ink: #ecebe6; --muted: #a29e95; --line: #2c2b27; --accent: #7cc4a8; --card: #1c1c1a; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 var(--sans); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  nav { position: sticky; top: 0; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 1; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .name { font-family: var(--serif); font-weight: 600; text-decoration: none; color: var(--ink); }
+  nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--ink); }
+  header { padding: 96px 0 56px; }
+  .eyebrow { color: var(--accent); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; margin: 0 0 16px; }
+  h1 { font-family: var(--serif); font-size: clamp(38px, 6vw, 54px); line-height: 1.1; margin: 0 0 20px; font-weight: 600; }
+  .lede { font-size: 20px; color: var(--muted); max-width: 600px; margin: 0 0 32px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 15px; }
+  .btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .btn:hover { border-color: var(--ink); }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: var(--serif); font-size: 28px; margin: 0 0 24px; font-weight: 600; }
+  p { margin: 0 0 18px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0 8px; }
+  .stat { border-left: 2px solid var(--accent); padding-left: 14px; }
+  .stat b { display: block; font-family: var(--serif); font-size: 28px; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  .work { display: grid; gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; }
+  .card h3 { margin: 0 0 4px; font-size: 18px; }
+  .card .for { color: var(--accent); font-size: 14px; margin: 0 0 12px; font-weight: 600; }
+  .card p { margin: 0; color: var(--muted); font-size: 16px; }
+  .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .principles h3 { font-size: 16px; margin: 0 0 6px; }
+  .principles p { color: var(--muted); font-size: 16px; margin: 0; }
+  .timeline { list-style: none; padding: 0; margin: 0; }
+  .timeline li { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px dashed var(--line); }
+  .timeline .when { color: var(--muted); font-size: 15px; }
+  .timeline b { display: block; }
+  .timeline span { color: var(--muted); font-size: 16px; }
+  footer { padding: 40px 0 64px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    nav ul { display: none; }
+    header { padding: 64px 0 40px; }
+    .stats, .principles { grid-template-columns: 1fr; }
+    .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  .role { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 8px; }
+  .role b { font-size: 18px; }
+  .role span { color: var(--muted); font-size: 15px; }
+  .intro { color: var(--muted); margin: 0 0 28px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .tags li { font-size: 13px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  .rolehead { margin: 44px 0 16px; padding-top: 4px; }
+  .rolehead:first-of-type { margin-top: 32px; }
+  .stack { display: grid; grid-template-columns: 160px 1fr; gap: 10px 20px; margin: 0; }
+  .stack dt { color: var(--muted); font-size: 15px; }
+  .stack dd { margin: 0; }
+  @media (max-width: 640px) { .stack { grid-template-columns: 1fr; } .stack dd { margin-bottom: 8px; } }
+  .pull { font-family: var(--serif); font-size: 24px; line-height: 1.4; border-left: 3px solid var(--accent); padding: 4px 0 4px 20px; margin: 28px 0; }
+  .beliefs { counter-reset: b; list-style: none; padding: 0; margin: 0; }
+  .beliefs li { counter-increment: b; display: grid; grid-template-columns: 36px 1fr; padding: 16px 0; border-bottom: 1px dashed var(--line); }
+  .beliefs li::before { content: counter(b, decimal-leading-zero); color: var(--accent); font-family: var(--serif); font-weight: 600; }
+  .beliefs b { display: block; margin-bottom: 2px; }
+  .beliefs span { color: var(--muted); }
+  .life { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .life .card p { color: var(--muted); }
+  .life .wide { grid-column: 1 / -1; }
+  .name-meaning { text-align: center; padding: 72px 0; border-top: 1px solid var(--line); }
+  .name-meaning .word { font-family: var(--serif); font-size: 44px; margin: 0; }
+  .name-meaning .def { color: var(--muted); margin: 4px 0 24px; font-style: italic; }
+  .name-meaning p.body { max-width: 560px; margin: 0 auto; }
+  @media (max-width: 640px) { .life { grid-template-columns: 1fr; } .pull { font-size: 20px; } }
+  h3.sub { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 36px 0 16px; }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="name" href="#">Ashish Choudhary</a>
+  <ul><li><a href="#story">Story</a></li><li><a href="#beliefs">Beliefs</a></li><li><a href="#work">Work</a></li><li><a href="#life">Life</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<main class="wrap">
+
+<header>
+  <p class="eyebrow">Currently: Engineer at Juspay</p>
+  <h1>Ashish Choudhary</h1>
+  <p class="lede">I'm an engineer who solves problems by looking at them from first principles, and who designs strategy for fun. I'm very honest and straightforward, in work and with people. Lately I've become someone who reads every day, does yoga, runs (occasionally) and loves music. Off work I keep my screen time close to zero, and I like to spend my time in lush green nature, sitting under trees and feeding dogs, cats and ants.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:aashish01official@gmail.com">Say hello</a>
+    <a class="btn" href="https://www.linkedin.com/in/ashish-choudhary-039954179/">LinkedIn</a>
+    <a class="btn" href="https://github.com/mind-ashish">GitHub</a>
+  </div>
+</header>
+
+<section id="story">
+  <h2>How I got here</h2>
+  <p>I started my career hopping between companies, trying to learn how work actually works. The comfortable product companies gave me a module: one small, well-abstracted part of a big system. I learned very little about how anything worked end to end.</p>
+  <p>So I left for startups. Twice in four jobs, I've walked out with nothing lined up, in search of more meaningful work. The startups meant eighteen-hour days and complete ownership. That's where I learned the absolute basics: how a product works from the first request to the last row in the database, and how to build one from nothing, even if only at small scale.</p>
+  <p>Then I went back to a product company, Juspay, to learn the other half: how to take what I'd learned to build and make it hold at enormous scale. Along the way I spent a year and a half trying to start my own company in my free time. It didn't work, and it taught me more than almost anything else.</p>
+  <p>I've had my share of setbacks. More than once I've walked away just before the reward arrived, and watched it reach everyone except me. I gave my best anyway, and I did it with love. I've never tried to hoard: I do good work, then leave it for others to use for years. None of it changed what I believe. Every setback has only made me more of what I have been.</p>
+  <p>Watching people who build companies and give them decades of their lives, I realised most of it is execution with perseverance: hard, repetitive, often unglamorous, and full of new fires. Underneath, it comes down to two things: product–market fit, and strategy. Good companies usually get the first right and find the second over years, through luck, outside help or trial and error.</p>
+  <p class="pull">The most valuable thing a company learns in a decade may come down to five minutes of fundamental truth. That's what makes the company work.</p>
+  <p>That's why strategy pulls me in. It has the same shape as an engineering problem: a black box. You don't know what you're solving or how, until you dig deep enough to understand it, and then you have the key. It also asks for imagination, which engineering rarely does out loud.</p>
+  <p>And I still feel that, as a country, we stopped thinking and imagining a long time ago. That's why we need to change.</p>
+</section>
+
+<section id="beliefs">
+  <h2>What I believe</h2>
+  <ol class="beliefs">
+    <li><div><b>Anything worth doing is worth doing well.</b><span>Wherever I commit, and however much, I do my duty and my best work, regardless of failures, setbacks or things not going as expected.</span></div></li>
+    <li><div><b>Fundamentals first, then the real world.</b><span>Anyone can learn the core of anything quickly. Then go solve a real problem with it, and you become good at whatever you find interesting.</span></div></li>
+    <li><div><b>Constraints are where strategy lives.</b><span>With plenty of resources you just choose. In a crisis, or with tight limits, you need a strategy. A great design makes up for weak parts and hard constraints. That's true of software and of businesses.</span></div></li>
+    <li><div><b>Think through every scenario, then imagine one more.</b><span>Careful, exhaustive reasoning and a bit of right-brain imagination together beat either alone.</span></div></li>
+    <li><div><b>Pick the hard problems.</b><span>I go looking for the hardest, most critical piece and pull it onto my own plate, so everyone else can move. I have a history of delivering high-value, high-impact work in short stints of time.</span></div></li>
+    <li><div><b>I value my time.</b><span>I guard it, and I'll happily spend money to save it. Having seen a lot of my efforts not turn into outcomes, knowing what not to do matters more to me than knowing what to do.</span></div></li>
+    <li><div><b>Coherence, and safe limits.</b><span>Lately I've come to believe in coherence, and in keeping safe limits, at work and with people. Bad experiences taught me this.</span></div></li>
+  </ol>
+</section>
+
+<section id="work">
+  <h2>Work</h2>
+  <p><b>Juspay</b> builds the payments infrastructure behind many of India's biggest apps: its SDKs serve hundreds of millions of people, and it processes 400 million+ transactions a day, over $1 trillion a year.* I'm on the Express Checkout team, which owns the checkout and payment orchestration platform at the heart of it. In four years I've grown from product engineer to SDE II, and from writing gateway integrations to building new card products from zero and designing solutions for banks and card networks. I pick the hard problems and ship them for maximum impact, in short, intense stints.</p>
+  <p style="font-size:13px;color:var(--muted)">*Company-wide figures.</p>
+  <div class="work">
+    <div class="card">
+      <h3>Scan2Pay · Tap2Pay · Click2Pay</h3>
+      <p class="for">Card network · 0 → 1 · team grew 2 → 15+</p>
+      <p>Wrote the backend from scratch for scan-to-pay and tap-to-pay, whose client SDK wallets use globally for cross-border payments: the microservices, the libraries, and the integration with Juspay's card tokenisation stack. Started with two of us; the team is now 15+.</p>
+      <ul class="tags"><li>Rust</li><li>Haskell</li><li>Tokenisation</li><li>PostgreSQL</li></ul>
+    </div>
+    <div class="card">
+      <h3>Card flows on a core payments engine</h3>
+      <p class="for">A major bank in the UK</p>
+      <p>Designed pre-auth, incremental auth, final auth, partial capture and void, zero-amount card checks and MOTO on Juspay's core payments engine, from PRD and merchant API spec to the changes in the order, transaction and gateway services.</p>
+      <ul class="tags"><li>Haskell</li><li>Payments engine</li><li>API design</li></ul>
+    </div>
+    <div class="card">
+      <h3>Co-branded card issuance SDK</h3>
+      <p class="for">Leading Indian bank</p>
+      <p>Backend for a plug-and-play SDK that lets a bank issue co-branded cards inside many merchants' apps. A 14-point threat model, and a multi-region design aiming for 99.999% uptime.</p>
+      <ul class="tags"><li>Security</li><li>Multi-region DR</li><li>Device binding</li></ul>
+    </div>
+    <div class="card">
+      <h3>POS terminal management system</h3>
+      <p class="for">A leading card network</p>
+      <p>The full life of a payment terminal, from provisioning and remote key injection to live payments, with its trust model built on device certificates, HSM-held keys and mTLS.</p>
+      <ul class="tags"><li>mTLS</li><li>HSM</li><li>MQTT</li></ul>
+    </div>
+    <div class="card">
+      <h3>Seamless MFA</h3>
+      <p class="for">Indian card issuer · 0 → 1</p>
+      <p>Backend for multi-factor authentication across mobile and internet banking.</p>
+      <ul class="tags"><li>Java</li><li>Auth</li></ul>
+    </div>
+    <div class="card">
+      <h3>Where it started: payment orchestration</h3>
+      <p class="for">Express Checkout · product engineer</p>
+      <p>Gateway integrations, PCI-compliance security modules, a PII encryption framework and integrity checks on Juspay's payment orchestrator, plus white-labelling it for issuers.</p>
+      <ul class="tags"><li>Haskell</li><li>PCI DSS</li><li>Encryption</li></ul>
+    </div>
+  </div>
+  <h3 class="sub">Engineering toolkit</h3>
+  <dl class="stack">
+    <dt>Languages</dt><dd>Haskell, Rust, Java, TypeScript</dd>
+    <dt>Data</dt><dd>PostgreSQL, MySQL, Redis, Elasticsearch; query tuning and database bottlenecks</dd>
+    <dt>Cloud</dt><dd>AWS serverless: Lambda, SQS, SNS, S3, RDS Proxy, WebSockets</dd>
+    <dt>Security</dt><dd>PCI DSS, PII encryption, mTLS, HSM key management, threat modelling</dd>
+    <dt>Scale</dt><dd>Low-latency code, thousands of TPS, multi-region disaster recovery</dd>
+  </dl>
+  <h3 class="sub">Before Juspay</h3>
+  <ul class="timeline">
+    <li><div class="when">2021 – 2022</div><div><b>Squareboat</b><span>Built Hudle's communities, games and real-time chat for 5–10 lakh users, plus search and recommendations on Elasticsearch.</span></div></li>
+    <li><div class="when">2020 – 2021</div><div><b>Eleserv Software</b><span>An incremental backup tool for terabytes of data at a large NBFC.</span></div></li>
+    <li><div class="when">2020</div><div><b>Newgen Software</b><span>Unified banking services during a merger of two banks in Kenya.</span></div></li>
+    <li><div class="when">2016 – 2020</div><div><b>B.Tech, Computer Science · GGSIPU</b><span></span></div></li>
+  </ul>
+</section>
+
+<section id="life">
+  <h2>Outside work</h2>
+  <div class="life">
+    <div class="card wide">
+      <h3>Aarambh</h3>
+      <p class="for">Things I care about, and have fun with</p>
+      <p>I'm associated with Aarambh, an NGO that brings children into government schools. Many are migrants of any age, with no schooling and no government identity. Aarambh first gives them about two years of informal education, so they can sit with children of their age and get past the language barrier. It helps them get identity documents like Aadhaar. With both in hand, they can enrol in a government school.</p>
+    </div>
+    <div class="card">
+      <h3>Under the trees</h3>
+      <p>I like to spend my free time in lush green nature, sitting under trees, watching the world and feeding dogs, cats and ants.</p>
+    </div>
+    <div class="card">
+      <h3>Books, yoga, running, music</h3>
+      <p>Lately I've become someone who reads every day, practises yoga and loves music. I love to run too, though I don't get the time as often as I'd like. With almost no screen time off work, there's room for all of it.</p>
+    </div>
+    <div class="card">
+      <h3>Liverpool</h3>
+      <p>A Liverpool follower. You'll Never Walk Alone.</p>
+    </div>
+    <div class="card">
+      <h3>Giving</h3>
+      <p>I contribute generously to several other meaningful causes. And I love giving gifts to street kids, and to people in general.</p>
+    </div>
+    <div class="card wide">
+      <h3>Few friends, very good ones</h3>
+      <p>I like to make a few friends, but very, very good ones. For the people I care about, I go well beyond to make things good.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="name-meaning wrap">
+  <p class="word">Ashish</p>
+  <p class="def">noun, Hindi: a blessing</p>
+  <p class="body">Through my work I've often been that for the teams and people around me, by carrying the hardest parts so they don't have to. It's what my name means, and it's who I truly want to be.</p>
+</div>
+
+<section id="contact" class="wrap">
+  <h2>Let's talk</h2>
+  <p>About payments, strategy, a hard problem, a good book or Liverpool's last match.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:aashish01official@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/ashish-choudhary-039954179/">LinkedIn</a>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Ashish Choudhary. Views are my own.</div></footer>
+
+</body>
+</html>
